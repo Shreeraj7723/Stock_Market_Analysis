@@ -113,7 +113,7 @@ FROM returns;
 - Measured trader efficiency using win rate and execution rate
 
 ##  Project Structure
-Stock-Market-Analysis/
+Stock-Market-Analysis/ Excel
 │
 ├── SQL/
 │   └── KPI_Views.sql
@@ -121,10 +121,9 @@ Stock-Market-Analysis/
 ├── PowerBI/
 │   └── Stock_Market_Analysis.pbix
 │
-├── Screenshots/
-│   ├── Market_Performance.png
-│   ├── Portfolio_Performance.png
-│   └── Trader_Performance.png
+├── Tableau/
+│   ├── SD_Stock_Market_Analysis.twbx
+│   
 │
 └── README.md
 
